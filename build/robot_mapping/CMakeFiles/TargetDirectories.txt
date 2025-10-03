@@ -1,0 +1,9 @@
+/home/nidhi/my_lidar_bot/build/robot_mapping/CMakeFiles/uninstall.dir
+/home/nidhi/my_lidar_bot/build/robot_mapping/CMakeFiles/robot_mapping_uninstall.dir
+/home/nidhi/my_lidar_bot/build/robot_mapping/CMakeFiles/test.dir
+/home/nidhi/my_lidar_bot/build/robot_mapping/CMakeFiles/edit_cache.dir
+/home/nidhi/my_lidar_bot/build/robot_mapping/CMakeFiles/rebuild_cache.dir
+/home/nidhi/my_lidar_bot/build/robot_mapping/CMakeFiles/list_install_components.dir
+/home/nidhi/my_lidar_bot/build/robot_mapping/CMakeFiles/install.dir
+/home/nidhi/my_lidar_bot/build/robot_mapping/CMakeFiles/install/local.dir
+/home/nidhi/my_lidar_bot/build/robot_mapping/CMakeFiles/install/strip.dir

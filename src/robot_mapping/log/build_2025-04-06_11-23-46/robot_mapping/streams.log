@@ -1,0 +1,126 @@
+[0.010s] Invoking command in '/home/nidhi/my_lidar_bot/src/robot_mapping/build/robot_mapping': CMAKE_PREFIX_PATH=/home/nidhi/ros2_ws/install/test_ros_gz_bridge:/home/nidhi/ros2_ws/install/rtabmap_ros:/home/nidhi/ros2_ws/install/rtabmap_launch:/home/nidhi/ros2_ws/install/rtabmap_demos:/home/nidhi/ros2_ws/install/rtabmap_slam:/home/nidhi/ros2_ws/install/rtabmap_odom:/home/nidhi/ros2_ws/install/rtabmap_conversions:/home/nidhi/ros2_ws/install/rtabmap_msgs:/home/nidhi/ros2_ws/install/ros_ign_interfaces:/home/nidhi/ros2_ws/install/ros_ign:/home/nidhi/ros2_ws/install/ros_ign_image:/home/nidhi/ros2_ws/install/ros_ign_gazebo_demos:/home/nidhi/ros2_ws/install/ros_ign_gazebo:/home/nidhi/ros2_ws/install/ros_ign_bridge:/home/nidhi/ros2_ws/install/ros_gz:/home/nidhi/ros2_ws/install/ros_gz_sim_demos:/home/nidhi/ros2_ws/install/ros_gz_sim:/home/nidhi/ros2_ws/install/ros_gz_image:/home/nidhi/ros2_ws/install/ros_gz_bridge:/home/nidhi/ros2_ws/install/ros_gz_interfaces:/home/nidhi/ros2_ws/install/x500_hover:/home/nidhi/ros2_ws/install/udp_camera_publisher:/home/nidhi/ros2_ws/install/rtabmap_python:/home/nidhi/ros2_ws/install/mavros_launch_pkg:/home/nidhi/ros2_ws/install/gstreamer_to_ros:/home/nidhi/ros2_ws/install/camera_publisher:/opt/ros/humble:/home/nidhi/ros2_ws/install/mavros_custom:/home/nidhi/ros2_ws/src/install/rplidar_ros /usr/bin/cmake /home/nidhi/my_lidar_bot/src/robot_mapping -DCMAKE_INSTALL_PREFIX=/home/nidhi/my_lidar_bot/src/robot_mapping/install/robot_mapping
+[0.109s] -- The C compiler identification is GNU 11.4.0
+[0.209s] -- The CXX compiler identification is GNU 11.4.0
+[0.218s] -- Detecting C compiler ABI info
+[0.315s] -- Detecting C compiler ABI info - done
+[0.326s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.327s] -- Detecting C compile features
+[0.328s] -- Detecting C compile features - done
+[0.332s] -- Detecting CXX compiler ABI info
+[0.418s] -- Detecting CXX compiler ABI info - done
+[0.427s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.427s] -- Detecting CXX compile features
+[0.428s] -- Detecting CXX compile features - done
+[0.437s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.592s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.698s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[0.747s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.753s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.762s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.774s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.790s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.836s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.839s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.945s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.981s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.015s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.027s] -- Looking for pthread.h
+[1.116s] -- Looking for pthread.h - found
+[1.117s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.213s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.214s] -- Found Threads: TRUE  
+[1.262s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.288s] -- Found nav_msgs: 4.8.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.303s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[1.340s] -- Found xacro: 2.0.13 (/opt/ros/humble/share/xacro/cmake)
+[1.342s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[1.355s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[1.356s] -- Checking for module 'bullet>=2.82'
+[1.376s] --   Found bullet, version 3.05
+[1.533s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[1.611s] -- Found assimp: /usr/include (found version "5.2.0") 
+[1.645s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[1.677s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[1.693s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[1.699s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.706s] -- Searching for dependencies of ignition-math6
+[1.707s] -- Looking for OGRE...
+[1.708s] -- OGRE_PREFIX_WATCH changed.
+[1.712s] -- Checking for module 'OGRE'
+[1.725s] --   Found OGRE, version 1.9.0
+[1.772s] -- Found Ogre Ghadamon (1.9.0)
+[1.783s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[1.791s] -- Looking for OGRE_Paging...
+[1.797s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[1.797s] -- Looking for OGRE_Terrain...
+[1.802s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[1.802s] -- Looking for OGRE_Property...
+[1.807s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[1.807s] -- Looking for OGRE_RTShaderSystem...
+[1.811s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[1.811s] -- Looking for OGRE_Volume...
+[1.816s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[1.816s] -- Looking for OGRE_Overlay...
+[1.821s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[1.923s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.928s] -- Looking for ignition-transport8 -- found version 8.2.1
+[1.928s] -- Searching for dependencies of ignition-transport8
+[1.944s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[1.953s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[1.957s] -- Checking for module 'libzmq >= 4'
+[1.974s] --   Found libzmq , version 4.3.4
+[2.023s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[2.033s] -- Checking for module 'uuid'
+[2.055s] --   Found uuid, version 2.37.2
+[2.100s] -- Found UUID: TRUE  
+[2.106s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[2.107s] -- Searching for dependencies of ignition-msgs5
+[2.123s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.129s] -- Checking for module 'tinyxml2'
+[2.149s] --   Found tinyxml2, version 9.0.0
+[2.199s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[2.205s] -- Looking for ignition-common3 -- found version 3.14.0
+[2.205s] -- Searching for dependencies of ignition-common3
+[2.206s] -- Looking for dlfcn.h - found
+[2.208s] -- Looking for libdl - found
+[2.210s] -- Found DL: TRUE  
+[2.225s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[2.225s] -- Searching for <ignition-common3> component [graphics]
+[2.230s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[2.230s] -- Searching for dependencies of ignition-common3-graphics
+[2.231s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.234s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[2.234s] -- Searching for dependencies of ignition-fuel_tools4
+[2.347s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[2.363s] -- Checking for module 'jsoncpp'
+[2.384s] --   Found jsoncpp, version 1.9.5
+[2.430s] -- Found JSONCPP: TRUE  
+[2.440s] -- Checking for module 'libzip'
+[2.463s] --   Found libzip, version 1.7.3
+[2.510s] -- Found ZIP: TRUE  
+[2.510s] -- Looking for ignition-common3 -- found version 3.14.0
+[2.511s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.511s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[2.520s] -- Gazebo version: 11.10
+[2.521s] -- Checking for module 'tbb'
+[2.543s] --   Found tbb, version 2021.5.0
+[2.606s] [31mCMake Error at CMakeLists.txt:18 (find_package):
+[2.606s]   By not providing "Findlaunch.cmake" in CMAKE_MODULE_PATH this project has
+[2.606s]   asked CMake to find a package configuration file provided by "launch", but
+[2.606s]   CMake did not find one.
+[2.606s] 
+[2.606s]   Could not find a package configuration file provided by "launch" with any
+[2.606s]   of the following names:
+[2.606s] 
+[2.606s]     launchConfig.cmake
+[2.606s]     launch-config.cmake
+[2.606s] 
+[2.606s]   Add the installation prefix of "launch" to CMAKE_PREFIX_PATH or set
+[2.606s]   "launch_DIR" to a directory containing one of the above files.  If "launch"
+[2.606s]   provides a separate development package or SDK, be sure it has been
+[2.606s]   installed.
+[2.606s] 
+[2.607s] [0m
+[2.607s] -- Configuring incomplete, errors occurred!
+[2.607s] See also "/home/nidhi/my_lidar_bot/src/robot_mapping/build/robot_mapping/CMakeFiles/CMakeOutput.log".
+[2.615s] Invoked command in '/home/nidhi/my_lidar_bot/src/robot_mapping/build/robot_mapping' returned '1': CMAKE_PREFIX_PATH=/home/nidhi/ros2_ws/install/test_ros_gz_bridge:/home/nidhi/ros2_ws/install/rtabmap_ros:/home/nidhi/ros2_ws/install/rtabmap_launch:/home/nidhi/ros2_ws/install/rtabmap_demos:/home/nidhi/ros2_ws/install/rtabmap_slam:/home/nidhi/ros2_ws/install/rtabmap_odom:/home/nidhi/ros2_ws/install/rtabmap_conversions:/home/nidhi/ros2_ws/install/rtabmap_msgs:/home/nidhi/ros2_ws/install/ros_ign_interfaces:/home/nidhi/ros2_ws/install/ros_ign:/home/nidhi/ros2_ws/install/ros_ign_image:/home/nidhi/ros2_ws/install/ros_ign_gazebo_demos:/home/nidhi/ros2_ws/install/ros_ign_gazebo:/home/nidhi/ros2_ws/install/ros_ign_bridge:/home/nidhi/ros2_ws/install/ros_gz:/home/nidhi/ros2_ws/install/ros_gz_sim_demos:/home/nidhi/ros2_ws/install/ros_gz_sim:/home/nidhi/ros2_ws/install/ros_gz_image:/home/nidhi/ros2_ws/install/ros_gz_bridge:/home/nidhi/ros2_ws/install/ros_gz_interfaces:/home/nidhi/ros2_ws/install/x500_hover:/home/nidhi/ros2_ws/install/udp_camera_publisher:/home/nidhi/ros2_ws/install/rtabmap_python:/home/nidhi/ros2_ws/install/mavros_launch_pkg:/home/nidhi/ros2_ws/install/gstreamer_to_ros:/home/nidhi/ros2_ws/install/camera_publisher:/opt/ros/humble:/home/nidhi/ros2_ws/install/mavros_custom:/home/nidhi/ros2_ws/src/install/rplidar_ros /usr/bin/cmake /home/nidhi/my_lidar_bot/src/robot_mapping -DCMAKE_INSTALL_PREFIX=/home/nidhi/my_lidar_bot/src/robot_mapping/install/robot_mapping
